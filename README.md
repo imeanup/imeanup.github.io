@@ -33,4 +33,4 @@ If you’ve got a small project or a specific problem, I’d rather try it out t
 * GitHub: [@imeanup](https://github.com/imeanup)
 * Keybase: [keybase.io/imeanup](https://keybase.io/imeanup) — fastest way to reach me for quick questions
 
-Thanks for stopping by! ![](https://komarev.com/ghpvc/?username=imeanup\&color=green)
+Thanks for stopping by! ![](https://komarev.com/ghpvc/?username=imeanup&color=green)
